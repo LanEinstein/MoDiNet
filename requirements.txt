@@ -1,0 +1,16 @@
+# Core dependencies for training and evaluating MoDiNet.
+torch>=2.0
+numpy>=1.23
+scikit-learn>=1.1
+
+# Optional: handcrafted descriptor extraction (modinet/features/).
+# The pooled divergence/curl descriptor (geometry.py) needs only NumPy above.
+# Uncomment the extractor dependencies you need:
+#
+# Action-unit change (au.py) via the OpenGraphAU detector:
+# torchvision>=0.15
+# pillow>=9.0
+#
+# MDMO descriptor (mdmo.py, landmarks.py):
+# opencv-contrib-python>=4.6
+# dlib>=19.24

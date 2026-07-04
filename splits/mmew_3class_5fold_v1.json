@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "split_kind": "stratified_5fold",
+    "dataset": "mmew",
+    "n_class": 3,
+    "n_actual_classes": 3,
+    "k": 5,
+    "split_seed": 20260613,
+    "protocol_id": "13fb9d9a9321c4b6",
+    "csv_path": "data/MMEW/index_mmew_3class.csv",
+    "csv_md5": "36d0ec0edb20d37e46c0eeb2f1294704",
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "global_class_counts": {
+      "0": 109,
+      "1": 36,
+      "2": 89
+    },
+    "rare_classes": [
+      1,
+      2
+    ],
+    "partition_objective": 0.047543,
+    "partition_class_complete": true,
+    "partition_n_starts": 512,
+    "partition_best_start": 1,
+    "inner_val_ratio_target": 0.2,
+    "selector_config": {
+      "r_target": 0.2,
+      "fallback_ratio_max": 0.25,
+      "min_count_floor": 1,
+      "min_count_cap": 5,
+      "min_count_pct": 0.1
+    }
+  },
+  "folds": [
+    {
+      "fold_id": "fold_0",
+      "test_subjects": [
+        "S07",
+        "S12",
+        "S17",
+        "S18",
+        "S23",
+        "S30"
+      ],
+      "test_subjects_n": 6,
+      "test_clips": 59,
+      "test_class_counts": {
+        "0": 28,
+        "1": 6,
+        "2": 25
+      },
+      "pool_subjects_n": 24,
+      "fit_subjects": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S13",
+        "S15",
+        "S19",
+        "S20",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "val_subjects": [
+        "S02",
+        "S14",
+        "S16",
+        "S21",
+        "S22"
+      ],
+      "fit_subjects_n": 19,
+      "val_subjects_n": 5,
+      "fit_clips": 140,
+      "val_clips": 35,
+      "fit_class_counts": {
+        "0": 65,
+        "1": 24,
+        "2": 51
+      },
+      "val_class_counts": {
+        "0": 16,
+        "1": 6,
+        "2": 13
+      },
+      "inner_val": {
+        "trial_n": 5,
+        "target_n": 5,
+        "fallback_n_max": 6,
+        "subject_ratio": 0.208333,
+        "clip_ratio": 0.2,
+        "js_divergence": 2e-05,
+        "class_complete": true,
+        "rare_class_exception": false,
+        "note": "ok",
+        "candidates_evaluated": 4096,
+        "min_count_c": {
+          "0": 5,
+          "1": 3,
+          "2": 5
+        }
+      }
+    },
+    {
+      "fold_id": "fold_1",
+      "test_subjects": [
+        "S05",
+        "S15",
+        "S16",
+        "S21",
+        "S26",
+        "S29"
+      ],
+      "test_subjects_n": 6,
+      "test_clips": 47,
+      "test_class_counts": {
+        "0": 22,
+        "1": 8,
+        "2": 17
+      },
+      "pool_subjects_n": 24,
+      "fit_subjects": [
+        "S01",
+        "S03",
+        "S04",
+        "S06",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S14",
+        "S17",
+        "S18",
+        "S19",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S28",
+        "S30"
+      ],
+      "val_subjects": [
+        "S02",
+        "S07",
+        "S13",
+        "S20",
+        "S22"
+      ],
+      "fit_subjects_n": 19,
+      "val_subjects_n": 5,
+      "fit_clips": 150,
+      "val_clips": 37,
+      "fit_class_counts": {
+        "0": 70,
+        "1": 22,
+        "2": 58
+      },
+      "val_class_counts": {
+        "0": 17,
+        "1": 6,
+        "2": 14
+      },
+      "inner_val": {
+        "trial_n": 5,
+        "target_n": 5,
+        "fallback_n_max": 6,
+        "subject_ratio": 0.208333,
+        "clip_ratio": 0.197861,
+        "js_divergence": 0.000147,
+        "class_complete": true,
+        "rare_class_exception": false,
+        "note": "ok",
+        "candidates_evaluated": 4096,
+        "min_count_c": {
+          "0": 5,
+          "1": 2,
+          "2": 5
+        }
+      }
+    },
+    {
+      "fold_id": "fold_2",
+      "test_subjects": [
+        "S01",
+        "S04",
+        "S13",
+        "S20",
+        "S24",
+        "S27"
+      ],
+      "test_subjects_n": 6,
+      "test_clips": 43,
+      "test_class_counts": {
+        "0": 20,
+        "1": 8,
+        "2": 15
+      },
+      "pool_subjects_n": 24,
+      "fit_subjects": [
+        "S02",
+        "S03",
+        "S06",
+        "S07",
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S22",
+        "S23",
+        "S25",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "val_subjects": [
+        "S05",
+        "S09",
+        "S19",
+        "S21",
+        "S26"
+      ],
+      "fit_subjects_n": 19,
+      "val_subjects_n": 5,
+      "fit_clips": 153,
+      "val_clips": 38,
+      "fit_class_counts": {
+        "0": 72,
+        "1": 22,
+        "2": 59
+      },
+      "val_class_counts": {
+        "0": 17,
+        "1": 6,
+        "2": 15
+      },
+      "inner_val": {
+        "trial_n": 5,
+        "target_n": 5,
+        "fallback_n_max": 6,
+        "subject_ratio": 0.208333,
+        "clip_ratio": 0.198953,
+        "js_divergence": 0.000217,
+        "class_complete": true,
+        "rare_class_exception": false,
+        "note": "ok",
+        "candidates_evaluated": 4096,
+        "min_count_c": {
+          "0": 5,
+          "1": 2,
+          "2": 5
+        }
+      }
+    },
+    {
+      "fold_id": "fold_3",
+      "test_subjects": [
+        "S03",
+        "S06",
+        "S10",
+        "S11",
+        "S14",
+        "S25"
+      ],
+      "test_subjects_n": 6,
+      "test_clips": 44,
+      "test_class_counts": {
+        "0": 21,
+        "1": 6,
+        "2": 17
+      },
+      "pool_subjects_n": 24,
+      "fit_subjects": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S07",
+        "S09",
+        "S13",
+        "S15",
+        "S16",
+        "S19",
+        "S20",
+        "S21",
+        "S23",
+        "S24",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "val_subjects": [
+        "S08",
+        "S12",
+        "S17",
+        "S18",
+        "S22"
+      ],
+      "fit_subjects_n": 19,
+      "val_subjects_n": 5,
+      "fit_clips": 152,
+      "val_clips": 38,
+      "fit_class_counts": {
+        "0": 70,
+        "1": 24,
+        "2": 58
+      },
+      "val_class_counts": {
+        "0": 18,
+        "1": 6,
+        "2": 14
+      },
+      "inner_val": {
+        "trial_n": 5,
+        "target_n": 5,
+        "fallback_n_max": 6,
+        "subject_ratio": 0.208333,
+        "clip_ratio": 0.2,
+        "js_divergence": 6.7e-05,
+        "class_complete": true,
+        "rare_class_exception": false,
+        "note": "ok",
+        "candidates_evaluated": 4096,
+        "min_count_c": {
+          "0": 5,
+          "1": 3,
+          "2": 5
+        }
+      }
+    },
+    {
+      "fold_id": "fold_4",
+      "test_subjects": [
+        "S02",
+        "S08",
+        "S09",
+        "S19",
+        "S22",
+        "S28"
+      ],
+      "test_subjects_n": 6,
+      "test_clips": 41,
+      "test_class_counts": {
+        "0": 18,
+        "1": 8,
+        "2": 15
+      },
+      "pool_subjects_n": 24,
+      "fit_subjects": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S20",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S29",
+        "S30"
+      ],
+      "val_subjects": [
+        "S07",
+        "S10",
+        "S18",
+        "S21",
+        "S26"
+      ],
+      "fit_subjects_n": 19,
+      "val_subjects_n": 5,
+      "fit_clips": 154,
+      "val_clips": 39,
+      "fit_class_counts": {
+        "0": 73,
+        "1": 22,
+        "2": 59
+      },
+      "val_class_counts": {
+        "0": 18,
+        "1": 6,
+        "2": 15
+      },
+      "inner_val": {
+        "trial_n": 5,
+        "target_n": 5,
+        "fallback_n_max": 6,
+        "subject_ratio": 0.208333,
+        "clip_ratio": 0.202073,
+        "js_divergence": 9.1e-05,
+        "class_complete": true,
+        "rare_class_exception": false,
+        "note": "ok",
+        "candidates_evaluated": 4096,
+        "min_count_c": {
+          "0": 5,
+          "1": 2,
+          "2": 5
+        }
+      }
+    }
+  ]
+}
